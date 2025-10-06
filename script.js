@@ -43,7 +43,7 @@ function registerman(){
     else if((manid&&manname&&pass&&mail) in localStorage){
         alert("user already registered....")
         alert("please login....")
-        window.location="./login.html"
+        window.location="./index.html"
     }
     else{
         manager={
@@ -56,12 +56,12 @@ function registerman(){
         localStorage.setItem(manager.managerid,JSON.stringify(manager));
         alert("Registration completed")
         alert("please login....")
-        window.location="./login.html"
+        window.location="./index.html"
     }
 
 }
 function log(){
-    window.location="./login.html"
+    window.location="./index.html"
 }
 
 
@@ -126,5 +126,5 @@ function del(em){
 }
 
 function logout(){
-    window.location='./login.html'
+    window.location='./index.html'
 }
