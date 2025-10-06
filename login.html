@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>employee</title>
+     <!-- bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <!-- fontawesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- css -->
+    <link rel="stylesheet" href="./style.css">
+</head>
+<style>
+    body{
+        content:" ";
+        top: 0;
+        bottom: 0;
+        left: 0;
+        background-image: url("https://th.bing.com/th/id/OIP.zBP-FNyoeiftJD1PRt9MuAHaEK?o=7&cb=12rm=3&rs=1&pid=ImgDetMain&o=7&rm=3");
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+    .card{
+        background: linear-gradient(321deg,lightblue,white);
+        margin-top: 30%;
+    }
+</style>
+<body>
+
+    <div class="container">
+        <div class="row">
+            <div class="col-6">
+
+            </div>
+            <div class="col-6 mt-5">
+                <div class="card w-50 text-center">
+                <input type="text" id="managerid" class="form-control w-50  mt-5" placeholder="please enter manager name" style="margin-left: 25%;">
+                <input type="password" id="password" class="form-control mt-3 w-50 " placeholder="enter your password"style="margin-left: 25%;">
+                <button class="btn text-light bg-info mt-3 fw-bold w-50 " onclick="login()"style="margin-left: 25%;">Login</button>
+                <p class="text-primary mt-4">new user? <button class="btn text-primary border-light" onclick="reg()">
+                    Register
+                </button></p> 
+                </div>
+            </div>
+        </div>
+    </div>
+    
+</body>
+<script src="./script.js"></script>
+</html>
